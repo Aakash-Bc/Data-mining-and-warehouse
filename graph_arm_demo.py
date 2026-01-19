@@ -72,7 +72,7 @@ for edge in G.edges(data=True):
         print(f"Support: {round(support,2)} | Confidence: {round(conf_B_A,2)}\n")
 
 # -----------------------------
-# STEP 5: GRAPH VISUALIZATION
+# STEP 5: GRAPH VISUALIZATION AND LINE
 # -----------------------------
 plt.figure(figsize=(8, 6))
 pos = nx.spring_layout(G)
@@ -83,7 +83,4 @@ nx.draw_networkx_edge_labels(G, pos, edge_labels=weights)
 
 plt.title("Graph-Based Association Rule Network (CSV Dataset)")
 plt.show()
-
-
-
 
